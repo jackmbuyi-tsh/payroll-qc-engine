@@ -1,0 +1,26 @@
+{
+  "year": 2025,
+  "source_note": "Parameters as published for 2025 by Revenu Québec, Retraite Québec, ESDC and the CRA. Verify against the official tables before relying on them; add a new file per year rather than editing this one.",
+  "qpp": {
+    "max_pensionable_earnings": "71300.00",
+    "basic_exemption": "3500.00",
+    "employee_rate": "0.064",
+    "employer_rate": "0.064",
+    "max_employee_contribution": "4339.20",
+    "additional_max_pensionable_earnings": "81200.00",
+    "additional_rate": "0.04",
+    "max_additional_contribution": "396.00"
+  },
+  "ei_quebec": {
+    "max_insurable_earnings": "65700.00",
+    "employee_rate": "0.0131",
+    "employer_multiplier": "1.4",
+    "max_employee_premium": "860.67"
+  },
+  "qpip": {
+    "max_insurable_earnings": "98000.00",
+    "employee_rate": "0.00494",
+    "employer_rate": "0.00692",
+    "max_employee_premium": "484.12"
+  }
+}

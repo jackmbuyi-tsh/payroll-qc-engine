@@ -1,0 +1,27 @@
+[build-system]
+requires = ["hatchling>=1.21"]
+build-backend = "hatchling.build"
+
+[project]
+name = "payroll-qc-engine"
+version = "0.1.0"
+description = "Canadian payroll engine (Québec + federal): gross-to-net, contributions with yearly maximums, retro pay, T4/RL-1"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+authors = [{ name = "Jack Mbuyi" }]
+dependencies = ["pydantic>=2.6", "fastapi>=0.110"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "httpx>=0.27", "hypothesis>=6"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/payroll"]
+
+[tool.hatch.build.targets.wheel.force-include]
+"src/payroll/rate_tables" = "payroll/rate_tables"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+addopts = "-ra"
